@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Presently</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="student_id">Student ID</string>
+    <string name="i_am_a_lecturer">I am a Lecturer</string>
+    <string name="start_session">Start Session</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="view_reports">View Reports</string>
+    <string name="my_attendance">My Attendance</string>
+    <string name="logout">Logout</string>
+    <string name="course_name">Course Name</string>
+    <string name="session_duration">Session Duration (minutes)</string>
+    <string name="generate_qr">Generate QR Code</string>
+    <string name="session_active">Session Active</string>
+    <string name="session_ended">Session Ended</string>
+    <string name="attendance_marked">Attendance marked successfully!</string>
+    <string name="already_marked">Attendance already recorded for this session.</string>
+    <string name="session_expired">This session has expired.</string>
+    <string name="download_pdf">Download PDF Report</string>
+</resources>

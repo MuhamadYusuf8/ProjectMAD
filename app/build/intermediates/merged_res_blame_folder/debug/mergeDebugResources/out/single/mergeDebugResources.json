@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\layout_item_session.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\layout\\item_session.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\layout_activity_student_dashboard.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\layout\\activity_student_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\layout_activity_qr_display.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\layout\\activity_qr_display.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\layout_item_attendance_history.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\layout\\item_attendance_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\layout_activity_student_history.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\layout\\activity_student_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\menu_menu_main.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\menu\\menu_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\layout_activity_lecturer_dashboard.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\layout\\activity_lecturer_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "com.presently.app-debug-38:/layout_activity_register.xml.flat",
+        "source": "com.presently.app-main-40:/layout/activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\layout_activity_create_session.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\layout\\activity_create_session.xml"
+    },
+    {
+        "merged": "com.presently.app-debug-38:/layout_activity_create_session.xml.flat",
+        "source": "com.presently.app-main-40:/layout/activity_create_session.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-debug-38:\\layout_activity_attendance_report.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\9.3.0\\com.presently.app-main-40:\\layout\\activity_attendance_report.xml"
+    }
+]

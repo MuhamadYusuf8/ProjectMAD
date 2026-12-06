@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#00ACC1</color>
+    <color name="background">#0A0A0A</color>
+    <color name="black">#000000</color>
+    <color name="card_bg">#121212</color>
+    <color name="divider">#1E1E1E</color>
+    <color name="error">#C62828</color>
+    <color name="input_bg">#111111</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#1A237E</color>
+    <color name="success">#2E7D32</color>
+    <color name="surface">#1A1A2E</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="warning">#F57F17</color>
+    <color name="white">#FFFFFF</color>
+    <string name="already_marked">Attendance already recorded for this session.</string>
+    <string name="app_name">Presently</string>
+    <string name="attendance_marked">Attendance marked successfully!</string>
+    <string name="course_name">Course Name</string>
+    <string name="download_pdf">Download PDF Report</string>
+    <string name="email">Email</string>
+    <string name="full_name">Full Name</string>
+    <string name="gcm_defaultSenderId" translatable="false">709140836254</string>
+    <string name="generate_qr">Generate QR Code</string>
+    <string name="google_api_key" translatable="false">AIzaSyDbnfrPZ_OkBrOGvshC3EwnFEWCXpWLYI8</string>
+    <string name="google_app_id" translatable="false">1:709140836254:android:9d2e5e40a157ea5299308f</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDbnfrPZ_OkBrOGvshC3EwnFEWCXpWLYI8</string>
+    <string name="google_storage_bucket" translatable="false">finalexam-5cb86.firebasestorage.app</string>
+    <string name="i_am_a_lecturer">I am a Lecturer</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="my_attendance">My Attendance</string>
+    <string name="password">Password</string>
+    <string name="project_id" translatable="false">finalexam-5cb86</string>
+    <string name="register">Register</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="session_active">Session Active</string>
+    <string name="session_duration">Session Duration (minutes)</string>
+    <string name="session_ended">Session Ended</string>
+    <string name="session_expired">This session has expired.</string>
+    <string name="start_session">Start Session</string>
+    <string name="student_id">Student ID</string>
+    <string name="view_reports">View Reports</string>
+    <style name="ButtonPrimary" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+    <style name="CardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="contentPadding">16dp</item>
+        <item name="cardBackgroundColor">@color/card_bg</item>
+    </style>
+    <style name="Theme.Presently" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+    <style name="Theme.Presently.NoActionBar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+    <style name="Theme.Presently.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorBackground">@color/background</item>
+    </style>
+</resources>
